@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OpenTK" Version="4.9.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="BezierTriangle.Modern.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="BezierTriangleWindow.cs" />
+    <Compile Include="Camera\OrbitCamera.cs" />
+    <Compile Include="Geometry\DemoPatchFactory.cs" />
+    <Compile Include="Geometry\BlendedPatchNetwork.cs" />
+    <Compile Include="Geometry\PnTrianglePatch.cs" />
+    <Compile Include="Rendering\MeshBuffer.cs" />
+    <Compile Include="Rendering\ShaderProgram.cs" />
+    <Compile Include="Rendering\VertexTypes.cs" />
+  </ItemGroup>
+
+</Project>
